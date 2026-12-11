@@ -141,7 +141,7 @@ body {
   line-height: 1em;
   color: var(--text);
   margin-bottom: 1rem;
-  font-size: 50px;
+  font-size: clamp(2.25rem, 11vw, 3.125rem);
 }
 
 @media (min-width: 768px) {
@@ -559,8 +559,8 @@ body {
   font-family: "Oswald Variable", sans-serif;
   font-weight: 600;
   line-height: 1.05;
-  font-size: 56px;
-  margin-bottom: 15rem;
+  font-size: 52px;
+  margin-bottom: 8.5rem;
 }
 
 .marquee span {
@@ -571,6 +571,7 @@ body {
 @media (min-width: 768px) {
   .marquee {
     font-size: 96px;
+    margin-bottom: 15rem;
   }
   .marquee span {
     margin-right: 2.5rem;
@@ -1127,6 +1128,33 @@ a.about-link:hover strong {
 
 #end {
   height: 20vh;
+}
+
+@media (max-width: 479px) {
+  .glass-nav {
+    padding: 0.24rem 0.28rem;
+  }
+
+  .nav-list {
+    gap: 0.08rem;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+  }
+
+  .nav-link {
+    padding: 0.34rem 0.48rem;
+  }
+
+  .project-tile {
+    padding: 1.25rem;
+    border-radius: 20px;
+  }
+}
+
+@media (max-height: 540px) and (orientation: landscape) {
+  #home {
+    padding: 4.5rem 0 2rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
